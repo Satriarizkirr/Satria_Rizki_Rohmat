@@ -1,0 +1,56 @@
+/* Global styles (index.css) */
+
+/* Ensure Tailwind utilities still apply; this file is for small overrides */
+
+.postgres-icon {
+  width: 120px !important;
+  height: 120px !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
+
+/* If you want a responsive small-screen size, you can add media queries here */
+@media (max-width: 640px) {
+  .postgres-icon {
+    width: 96px !important;
+    height: 96px !important;
+  }
+}
+
+/* Balanced skill icon sizing so cards keep consistent heights */
+.skill-icon {
+  width: 64px !important;
+  height: 64px !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
+
+@media (min-width: 768px) {
+  .skill-icon {
+    width: 72px !important;
+    height: 72px !important;
+  }
+}
+
+/* Force SVGs and images inside .skill-icon to fill the wrapper */
+.skill-icon > img,
+.skill-icon > svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
+
+/* Some SVGs might use internal width/height attributes; ensure they scale */
+.skill-icon svg { width: 100% !important; height: 100% !important; }
+
+/* Ensure postgres-icon children also scale to the postgres wrapper */
+.postgres-icon > img,
+.postgres-icon > svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
